@@ -22,8 +22,8 @@ exports.handler = async (event) => {
 
   const accountSid = process.env.TWILIO_ACCOUNT_SID;
   const authToken = process.env.TWILIO_AUTH_TOKEN;
-  const fromNumber = process.env.TWILIO_FROM_NUMBER; // e.g.: +17372508034
-  const toListRaw = process.env.ALERT_TO_NUMBERS;    // e.g.: +918270207477
+  const fromNumber = process.env.TWILIO_FROM_NUMBER; 
+  const toListRaw = process.env.ALERT_TO_NUMBERS;    
 
   if (!accountSid || !authToken || !fromNumber || !toListRaw) {
     return { statusCode: 500, body: "Missing Twilio environment variables" };
